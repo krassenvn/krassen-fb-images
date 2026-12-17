@@ -1010,7 +1010,7 @@
    "KS600VS",
    "KS500RK",
    "KS23U",
-   "KS17TB(anh KS17TS)",
+   "KS17TS",
    "KS808",
    "KS09HA"
   ],
@@ -1029,7 +1029,7 @@
   "codes": [
    "KS500RK",
    "KS23U",
-   "KS17TB(anh KS17TS)",
+   "KS17TS",
    "KS808",
    "KS09HA",
    "KS600VS"
@@ -1048,7 +1048,7 @@
   "style": "pair",
   "codes": [
    "KS23U",
-   "KS17TB(anh KS17TS)",
+   "KS17TS",
    "KS808",
    "KS09HA",
    "KS600VS",
@@ -1067,7 +1067,7 @@
   "date": "2026-12-17",
   "style": "pair",
   "codes": [
-   "KS17TB(anh KS17TS)",
+   "KS17TS",
    "KS808",
    "KS09HA",
    "KS600VS",
@@ -1092,7 +1092,7 @@
    "KS600VS",
    "KS500RK",
    "KS23U",
-   "KS17TB(anh KS17TS)"
+   "KS17TS"
   ],
   "pages": [
    "108311425017369"
